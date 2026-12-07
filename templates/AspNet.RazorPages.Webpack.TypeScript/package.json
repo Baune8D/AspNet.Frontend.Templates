@@ -17,7 +17,7 @@
     "jquery-validation-unobtrusive": "^4.0.0"
   },
   "devDependencies": {
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.4",
     "@types/webpack": "^5.28.5",
     "aspnet-buildtools": "^0.3.4",
     "css-loader": "^7.1.5",
