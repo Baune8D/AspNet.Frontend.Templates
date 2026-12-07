@@ -13,10 +13,10 @@
   "dependencies": {
     "bootstrap": "^5.3.9",
     "jquery": "^3.8.0",
-    "sweetalert2": "^11.26.25"
+    "sweetalert2": "^11.26.26"
   },
   "devDependencies": {
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.4",
     "@types/webpack": "^5.28.5",
     "aspnet-buildtools": "^0.3.4",
     "css-loader": "^7.1.5",
