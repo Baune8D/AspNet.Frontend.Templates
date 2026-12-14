@@ -22,7 +22,7 @@
     "aspnet-buildtools": "^0.3.4",
     "css-loader": "^7.1.5",
     "css-minimizer-webpack-plugin": "^8.0.0",
-    "fork-ts-checker-webpack-plugin": "^9.2.0",
+    "fork-ts-checker-webpack-plugin": "^9.2.4",
     "mini-css-extract-plugin": "^2.10.2",
     "ts-loader": "^9.6.2",
     "tsconfig-paths-webpack-plugin": "^4.2.0",
